@@ -1,0 +1,14 @@
+/home/kishalay-dey-dip/MyCSharpProject/bin/Debug/net7.0/MyCSharpProject
+/home/kishalay-dey-dip/MyCSharpProject/bin/Debug/net7.0/MyCSharpProject.deps.json
+/home/kishalay-dey-dip/MyCSharpProject/bin/Debug/net7.0/MyCSharpProject.runtimeconfig.json
+/home/kishalay-dey-dip/MyCSharpProject/bin/Debug/net7.0/MyCSharpProject.dll
+/home/kishalay-dey-dip/MyCSharpProject/bin/Debug/net7.0/MyCSharpProject.pdb
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.AssemblyInfoInputs.cache
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.AssemblyInfo.cs
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.csproj.CoreCompileInputs.cache
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.dll
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/refint/MyCSharpProject.dll
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.pdb
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/MyCSharpProject.genruntimeconfig.cache
+/home/kishalay-dey-dip/MyCSharpProject/obj/Debug/net7.0/ref/MyCSharpProject.dll
